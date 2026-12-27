@@ -3,18 +3,203 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="BitLab 位算：计算机组成原理乘法与非恢复除法练习器">
+  <meta name="description" content="计算机组成原理练习中心：位算、缓存练习与浮点数表示三个练习器入口">
   <meta name="theme-color" content="#f3efe6">
-  <title>BitLab 位算 · 运算练习</title>
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='15' fill='%2314213d'/%3E%3Crect x='12' y='12' width='18' height='18' rx='4' fill='%23f3efe6'/%3E%3Crect x='34' y='34' width='18' height='18' rx='4' fill='%23cf4a25'/%3E%3Crect x='34' y='12' width='18' height='18' rx='4' fill='none' stroke='%23f3efe6' stroke-width='3'/%3E%3Crect x='12' y='34' width='18' height='18' rx='4' fill='none' stroke='%23f3efe6' stroke-width='3'/%3E%3C/svg%3E">
+  <title>计算机组成原理 · 练习中心</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='15' fill='%2314213d'/%3E%3Crect x='11' y='11' width='19' height='19' rx='4' fill='%232453d4'/%3E%3Crect x='34' y='11' width='19' height='19' rx='4' fill='%230d7169'/%3E%3Crect x='11' y='34' width='19' height='19' rx='4' fill='%23cb4723'/%3E%3Crect x='34' y='34' width='19' height='19' rx='4' fill='%23f3efe6'/%3E%3C/svg%3E">
   <link rel="stylesheet" href="styles.css">
 </head>
-<body>
-  <a class="skip-link" href="#main" data-action="skip-main">跳到主要内容</a>
-  <div id="app"></div>
-  <noscript>
-    <div class="noscript">此练习器需要启用 JavaScript 才能运行。</div>
-  </noscript>
-  <script src="app.js" defer></script>
+<body id="top">
+  <a class="skip-link" href="#apps">跳到练习器入口</a>
+
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="#top" aria-label="练习中心首页">
+        <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+        <span class="brand-text"><strong>练习中心</strong><small>CO · LAB</small></span>
+      </a>
+      <nav class="top-nav" aria-label="页面导航">
+        <a href="#apps">练习器</a>
+        <a href="#about">使用说明</a>
+        <span class="top-chip">3 MODULES · OFFLINE</span>
+      </nav>
+    </div>
+  </header>
+
+  <main class="view">
+    <section class="hero" aria-label="练习中心简介">
+      <div class="hero-copy">
+        <p class="eyebrow">Computer Organization · Practice Suite</p>
+        <h1>三个练习器，<br><span class="mark">一张工作台</span>。</h1>
+        <p class="hero-desc">把乘法与除法、缓存映射、IEEE 风格浮点表示放进同一个入口。选择一个练习器，直接开始推演、作答与核对。</p>
+        <div class="hero-chips" aria-label="项目特点">
+          <span class="hero-chip">3 个独立练习器</span>
+          <span class="hero-chip">纯静态 · 离线可用</span>
+          <span class="hero-chip">设置本地保存</span>
+        </div>
+      </div>
+
+      <div class="hero-visual" aria-hidden="true">
+        <div class="hv-ring"></div>
+        <div class="hv-board">
+          <div class="hv-head"><span>PRACTICE INDEX</span><span class="hv-status">READY · 03</span></div>
+          <div class="hv-row hv-calc">
+            <span class="hv-num">01</span>
+            <span class="hv-dot"></span>
+            <div class="hv-info"><strong>位算</strong><small>乘法 / 非恢复除法</small></div>
+            <span class="hv-glyph">×÷</span>
+          </div>
+          <div class="hv-row hv-cache">
+            <span class="hv-num">02</span>
+            <span class="hv-dot"></span>
+            <div class="hv-info"><strong>缓存练习</strong><small>直接 / 相连 / 组相连</small></div>
+            <span class="hv-glyph">▦</span>
+          </div>
+          <div class="hv-row hv-float">
+            <span class="hv-num">03</span>
+            <span class="hv-dot"></span>
+            <div class="hv-info"><strong>浮点表示</strong><small>IEEE 风格 S · E · M</small></div>
+            <span class="hv-glyph">1.0</span>
+          </div>
+          <div class="hv-foot"><span>SELECT A MODULE</span><span>↓</span></div>
+        </div>
+        <span class="hv-badge hv-badge-a">×</span>
+        <span class="hv-badge hv-badge-b">01</span>
+        <span class="hv-sticker">COURSE DESK · 2026</span>
+      </div>
+    </section>
+
+    <section class="apps" id="apps" aria-label="练习器入口">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Choose a Practice</p>
+          <h2>选择一个练习器</h2>
+        </div>
+        <p class="section-note">每个练习器都是独立页面，点击卡片即可进入。</p>
+      </div>
+
+      <div class="app-grid">
+        <a class="app-card card-calc" href="Calculate/index.html" aria-label="进入位算：乘法与非恢复除法练习">
+          <div class="card-top">
+            <span class="card-index">01</span>
+            <span class="card-glyph" aria-hidden="true">×<i>÷</i></span>
+            <span class="card-arrow" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </span>
+          </div>
+          <p class="card-kicker">BITLAB · ARITHMETIC</p>
+          <h3>位算 <small>BitLab</small></h3>
+          <p class="card-sub">乘法 / 非恢复除法练习</p>
+          <p class="card-desc">在 C-A-Q 寄存器中手动推演乘法与非恢复除法；支持随机或自定义算式、操作记录、列复制、HIT / MISS 草稿与正确流程展示。</p>
+          <div class="card-tags">
+            <span>C · A · Q</span>
+            <span>有符号 / 无符号</span>
+            <span>Show Answer</span>
+          </div>
+          <div class="mini mini-calc" aria-hidden="true">
+            <div class="mini-reg">
+              <span class="mini-key c">C</span><i class="one c">1</i>
+              <span class="mini-key a">A</span><i>0</i><i class="one a">1</i><i class="one a">1</i><i>0</i>
+              <span class="mini-key q">Q</span><i class="one q">1</i><i>0</i><i class="one q">1</i><i class="one q">1</i>
+            </div>
+            <div class="mini-ops">
+              <span class="mini-pill add">Add</span>
+              <span class="mini-pill shift">Shift Right</span>
+              <span class="mini-pill ok">✓ Check</span>
+            </div>
+          </div>
+          <div class="card-cta">
+            <span>进入练习</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            <code>Calculate/index.html</code>
+          </div>
+        </a>
+
+        <a class="app-card card-cache" href="Cache/index.html" aria-label="进入缓存练习：直接映射、相连映射与组相连映射">
+          <div class="card-top">
+            <span class="card-index">02</span>
+            <span class="card-glyph card-glyph-grid" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+            <span class="card-arrow" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </span>
+          </div>
+          <p class="card-kicker">CACHELAB · MEMORY</p>
+          <h3>缓存练习 <small>CacheLab</small></h3>
+          <p class="card-sub">直接 / 相连 / 组相连映射</p>
+          <p class="card-desc">分析 k 轮重复访问下的缓存内容与命中情况；支持拖拽地址块、点击表头复制整列、LRU 访问顺序草稿、HIT / MISS 作答与逐轮正确过程。</p>
+          <div class="card-tags">
+            <span>直接 / 相连 / 组相连</span>
+            <span>LRU</span>
+            <span>Show Answer</span>
+          </div>
+          <div class="mini mini-cache" aria-hidden="true">
+            <div class="mini-table-head"><span>Set</span><span>Pass 1</span><span>Pass 2</span><span>Pass 3</span></div>
+            <div class="mini-table-row"><span>Way 0</span><i>6F0</i><i>6F0</i><i class="hot">6F0</i></div>
+            <div class="mini-table-row"><span>Way 1</span><i>608</i><i class="hot">608</i><i class="hot">608</i></div>
+            <div class="mini-table-foot"><span>HIT / MISS</span><span class="hit">4</span><span class="hit">7</span><span class="hit">7</span></div>
+          </div>
+          <div class="card-cta">
+            <span>进入练习</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            <code>Cache/index.html</code>
+          </div>
+        </a>
+
+        <a class="app-card card-float" href="Float/index.html" aria-label="进入浮点数表示练习：IEEE 风格 S-E-M 编码">
+          <div class="card-top">
+            <span class="card-index">03</span>
+            <span class="card-glyph card-glyph-sem" aria-hidden="true"><i>S</i><i>E</i><i>M</i></span>
+            <span class="card-arrow" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </span>
+          </div>
+          <p class="card-kicker">FLOATLAB · ENCODING</p>
+          <h3>浮点表示 <small>FloatLab</small></h3>
+          <p class="card-sub">IEEE 风格 S-E-M 编码练习</p>
+          <p class="card-desc">把顶部给出的十进制有符号浮点数编码为 S-E-M 二进制串；支持随机取数与自设数值、可调位宽、Check、Show Answer 以及 ×2 / ÷2 草稿区。</p>
+          <div class="card-tags">
+            <span>S · E · M</span>
+            <span>随机 / 自设数值</span>
+            <span>Check</span>
+          </div>
+          <div class="mini mini-float" aria-hidden="true">
+            <div class="mini-sem">
+              <span class="mini-sem-group s"><small>S</small><b>1</b></span>
+              <span class="mini-sem-group e"><small>E</small><b>001</b><em>1</em></span>
+              <span class="mini-sem-group m"><small>M</small><b>1000</b></span>
+            </div>
+            <div class="mini-target"><span>TARGET</span><strong>−0.375</strong><span class="mini-pill ok">✓ Check</span></div>
+          </div>
+          <div class="card-cta">
+            <span>进入练习</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            <code>Float/index.html</code>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <section class="info-panel note-panel about-panel" id="about" aria-label="使用说明">
+      <p class="eyebrow">How to Use</p>
+      <h2>从入口直接开始</h2>
+      <p>整个项目无需构建、无需联网。打开根目录的 <code>index.html</code> 进入本页，点击任意练习器即可开始；各练习器的设置与进度独立保存在浏览器本地。</p>
+      <ul class="check-list">
+        <li>三个练习器均为独立纯静态页面</li>
+        <li>可在任意现代浏览器中离线运行</li>
+        <li>各练习器顶部均提供“返回首页”按钮，可随时回到本导航页</li>
+      </ul>
+      <div class="path-hint">
+        <span>项目入口</span>
+        <code>index.html</code>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <span>计算机组成原理 · 练习中心</span>
+      <span class="footer-mono">INDEX · CALCULATE · CACHE · FLOAT</span>
+    </div>
+  </footer>
 </body>
 </html>
